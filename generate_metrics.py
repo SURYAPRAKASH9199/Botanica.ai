@@ -139,7 +139,7 @@ def generate_evaluation_metrics(model_path, data_dir, class_indices_path, output
         f.write(f"Macro Avg F1: {report_dict['macro avg']['f1-score']:.4f}\n")
         f.write(f"Weighted Avg F1: {report_dict['weighted avg']['f1-score']:.4f}\n")
         
-    print(f"\n✅ All metric reports saved in the '{output_dir}' directory!")
+    print(f"\n[OK] All metric reports saved in the '{output_dir}' directory!")
     print(f"   - {metrics_path}")
     print(f"   - {cm_path}")
     print(f"   - {os.path.join(output_dir, 'full_classification_report.txt')}")
